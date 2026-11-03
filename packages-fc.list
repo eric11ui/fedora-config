@@ -143,6 +143,7 @@ del:virt-viewer
 add:gimp
 add:inkscape
 add:flameshot
+add:hugin
 add:gcolor3
 
 # GUI : Reseau
@@ -156,10 +157,9 @@ add:epiphany
 add:evolution
 add:vivaldi-stable
 add:google-chrome-stable
-add:firefox
+del:telegram-desktop
 add:discord
 add:torbrowser-launcher
-del:telegram-desktop
 
 # GUI : Utilitaires
 add:cool-retro-term
