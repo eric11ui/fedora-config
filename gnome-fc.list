@@ -35,7 +35,7 @@ add:decibels
 add:remmina
 add:epiphany
 add:guake
-add:deja-dup # Ajout pour moi
-add:gcolor3 # Ajout pour moi
-add:waydroid # Ajout pour moi
-add:syncthing # Ajout pour moi
+add:deja-dup
+add:gcolor3
+add:waydroid
+add:syncthing
