@@ -21,7 +21,7 @@ del:gnome-shell-extension-gsconnect
 
 # GNOME Apps
 del:gnome-terminal
-del:gnome-software
+add:gnome-software
 del:PackageKit
 add:ptyxis
 add:seahorse
