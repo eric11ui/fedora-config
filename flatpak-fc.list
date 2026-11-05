@@ -1,22 +1,22 @@
 # GUI : Bureautique
-add:org.onlyoffice.desktopeditors
-add:io.github.martchus.syncthingtray
+add:org.onlyoffice.desktopeditors # Ajout pour moi
+add:io.github.martchus.syncthingtray # Ajout pour moi
 
 # GUI : Sécurité
-add:com.bitwarden.desktop
+add:com.bitwarden.desktop # Ajout pour moi
 
 # GUI : Stockage dans le nuage
-add:com.synology.SynologyDrive
+add:com.synology.SynologyDrive # Ajout pour moi
 
 # GUI : Multimedia
-add:tv.plex.PlexDesktop
+add:tv.plex.PlexDesktop # Ajout pour moi
 add:re.fossplant.songrec
 add:com.obsproject.Studio
 add:com.obsproject.Studio.Plugin.BackgroundRemoval
 
 # GUI : Graphisme
 add:org.upscayl.Upscayl
-add:nl.emphisia.icon
+add:nl.emphisia.icon # Ajout pour moi
 
 # GUI : Internet
 del:com.anydesk.Anydesk
@@ -28,12 +28,12 @@ add:im.riot.Riot
 # GUI : Utilitaires
 del:com.usebottles.bottles
 add:com.github.tchx84.Flatseal
-add:com.mattjakeman.ExtensionManager
+add:com.mattjakeman.ExtensionManager # Ajout pour moi
 del:io.github.flattool.Warehouse
 
 # GUI : Notes
-add:net.cozic.joplin_desktop
-add:md.obsidian.Obsidian
+add:net.cozic.joplin_desktop # Ajout pour moi
+add:md.obsidian.Obsidian # Ajout pour moi
 
 # GUI : Jeux
 del:com.valvesoftware.Steam
@@ -44,10 +44,11 @@ add:com.vysp3r.ProtonPlus
 add:org.virt_manager.virt-viewer
 
 # GUI : Admin système
-add:net.nokyan.Resources
+add:net.nokyan.Resources # Ajout pour moi
 
 # GUI : Stream
 add:com.core447.StreamController
 
-# GUI : Afficheur de documents
-add:org.kde.okular
+# GUI ; Divers
+add:com.rafaelmardojai.Blanket
+add:org.kde.okular # Ajout pour moi

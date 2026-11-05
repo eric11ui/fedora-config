@@ -13,6 +13,9 @@ add:plasma-breeze
 add:akmod-nvidia
 add:xorg-x11-drv-nvidia-cuda
 
+# Menage Fedora
+del:abrt
+
 # Admin SYS
 add:cockpit
 add:cockpit-bridge
@@ -32,19 +35,6 @@ add:redhat-mono-vf-fonts
 add:redhat-mono-fonts
 add:redhat-display-vf-fonts
 add:redhat-display-fonts
-
-# GNOME Apps
-del:abrt
-del:gnome-terminal
-add:gnome-software
-del:PackageKit
-add:ptyxis
-add:seahorse
-add:gnome-tweaks
-add:file-roller
-add:dconf-editor
-add:evolution
-add:evolution-ews
 
 # CLI : Console
 add:screen
@@ -99,7 +89,6 @@ add:telnet
 # CLI : backup
 add:borgbackup
 add:plakar
-add:deja-dup
 
 # CLI : Multimedia
 add:abcde
@@ -108,7 +97,6 @@ add:vorbisgain
 add:mp3gain
 add:mediainfo
 add:yt-dlp
-del:cmus
 add:mpv
 
 # CLI : Divers
@@ -119,20 +107,14 @@ add:arm-image-installer
 
 # GUI : Multimedia
 add:pavucontrol
-del:clementine
 add:strawberry
 add:soundconverter
 add:kdenlive
 add:audacity
 add:easytag
-del:peek
 del:obs-studio
 del:obs-studio-plugin-browser
 add:mediainfo-gui
-del:HandBrake-gui
-del:smplayer
-add:showtime
-add:decibels
 
 # GUI : Virtualisation
 del:VirtualBox
@@ -142,19 +124,15 @@ del:virt-viewer
 # GUI : Graphisme
 add:gimp
 add:inkscape
-add:flameshot
+del:flameshot
 add:hugin
-add:gcolor3
 
 # GUI : Reseau
-add:remmina
 del:anydesk
 add:gqrx
 add:sdrpp
 
 # GUI : Internet
-add:epiphany
-add:evolution
 add:vivaldi-stable
 add:google-chrome-stable
 del:telegram-desktop
@@ -163,9 +141,7 @@ add:torbrowser-launcher
 
 # GUI : Utilitaires
 add:cool-retro-term
-add:guake
-add:waydroid
-add:syncthing
+
 
 # GUI : Sécurité
 add:keepassxc
