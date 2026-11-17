@@ -53,6 +53,7 @@ add:podman-tui
 add:podman-compose
 add:toolbox
 add:toolbox-extra-tools
+add:nodejs24
 
 # CLI : Scripting
 add:ShellCheck
