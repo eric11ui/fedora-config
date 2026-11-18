@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TastyTunes
+Comment=Contrôleur de bureau pour Cambridge Audio StreamMagic (MXN10)
+Exec=/home/eric/Documents/AppImages/TastyTunes-x86_64.AppImage
+Icon=/home/eric/Documents/AppImages/TastyTunes-x86_64.png
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupWMClass=TastyTunes
