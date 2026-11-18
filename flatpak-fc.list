@@ -10,6 +10,7 @@ add:com.synology.SynologyDrive
 
 # GUI : Multimedia
 add:tv.plex.PlexDesktop
+add:com.plexamp.Plexamp
 add:re.fossplant.songrec
 add:com.obsproject.Studio
 add:com.obsproject.Studio.Plugin.BackgroundRemoval
