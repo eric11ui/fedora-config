@@ -38,25 +38,27 @@ Ma configuration de Fedora (base Fedora Workstation). Configure & Met à jour Fe
 
 Les 4 fichiers mentionnés ci-dessus doivent être dans le même dossier.
 
-Exécuter avec les droits de super-utilisateur le scipt principal :
+1. Exécution du script
+    Exécuter avec les droits de super-utilisateur le scipt principal :
 
-    ./config.sh
+        ./config.sh
 
-Celui-ci peut être exécuté plusieurs fois de suite. Si des étapes sont déjà configurées, elles ne le seront pas à nouveau. De fait, le script peut être utilisé pour : 
+    Celui-ci peut être exécuté plusieurs fois de suite. Si des étapes sont déjà configurées, elles ne le seront pas à nouveau. De fait, le script peut être utilisé pour : 
 
- - Réaliser la configuration initiale du système
- - Mettre à jour la configuration du système
- - Effectuer les mises à jour des paquets
+    - Réaliser la configuration initiale du système
+    - Mettre à jour la configuration du système
+    - Effectuer les mises à jour des paquets
 
-Il est possible de faire uniquement une vérification des mises à jour (listing des paquets et flatpak à mettre à jour sans appliquer de modifications) via l'option check : 
+    Il est possible de faire uniquement une vérification des mises à jour (listing des paquets et flatpak à mettre à jour sans appliquer de modifications) via l'option check : 
 
-    ./config.sh check
+        ./config.sh check
 
 
-Il est possible d'avoir un aperçu des mises à jour disponibles dans les dépôts "testing" via l'option testing (Dispo uniquement pour Fedora) : 
+    Il est possible d'avoir un aperçu des mises à jour disponibles dans les dépôts "testing" via l'option testing (Dispo uniquement pour Fedora) : 
 
-    ./config.sh testing
-
+        ./config.sh testing
+2. Copier les fichiers, .desktop, du dossier `autostart` et les coller dans `~/.config/autostart`
+3. Copier les fichiers, .desktop, du dossier `AppImage - ajouter au menu des apps` et les coller dans `~/.local/share/applications/`
 
 
 ## Opérations réalisées par le script
