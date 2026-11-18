@@ -108,8 +108,10 @@ add:arm-image-installer
 
 # GUI : Multimedia
 add:pavucontrol
+
 ## Remplacer par com.plexamp.Plexamp
 del:strawberry
+
 add:soundconverter
 add:kdenlive
 add:audacity
