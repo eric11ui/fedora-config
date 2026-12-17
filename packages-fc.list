@@ -128,7 +128,7 @@ del:virt-viewer
 # GUI : Graphisme
 add:gimp
 add:inkscape
-del:flameshot
+add:flameshot
 add:hugin
 
 # GUI : Reseau
