@@ -26,7 +26,7 @@ add:cockpit-system
 add:cockpit-ws
 add:cockpit-podman
 add:cockpit-machines
-add:yumex
+del:yumex
 
 # Fonts
 add:redhat-text-vf-fonts
@@ -42,6 +42,7 @@ add:vim-enhanced
 
 # CLI : Contrib Fedora
 add:git
+add:gh
 add:koji
 add:mock
 add:python3-rpmfusion
@@ -60,6 +61,7 @@ add:ShellCheck
 
 # CLI : Système
 add:htop
+add:btop
 add:nmon
 add:glances
 del:neofetch
@@ -98,6 +100,7 @@ add:vorbisgain
 add:mp3gain
 add:mediainfo
 add:yt-dlp
+add:python3-streamlink
 add:mpv
 
 # CLI : Divers
@@ -145,7 +148,6 @@ add:torbrowser-launcher
 
 # GUI : Utilitaires
 add:cool-retro-term
-
 
 # GUI : Sécurité
 add:keepassxc
